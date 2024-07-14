@@ -16,7 +16,7 @@ Uncube is a speedcubing timer for the 21st century, designed to be a modern solu
    cd uncube
 3. Install dependencies:
    ```sh
-   npm install
+   yarn install
 
 ## Usage
 1. Open the web app [here](https://uncube.codelog.co.za/timer).
