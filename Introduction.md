@@ -1,6 +1,6 @@
 # Introduction to Uncube
 
-Uncube is a speedcubing timer built with modern web technologies to provide a seamless and accessible experience for speedcubers. As a Progressive Web App, it can be used directly in web browsers and installed on various devices, including Android, iPhone, and PC.
+[Uncube](https://uncube.codelog.co.za/timer) is a speedcubing timer built with modern web technologies to provide a seamless and accessible experience for speedcubers. As a Progressive Web App, it can be used directly in web browsers and installed on various devices, including Android, iPhone, and PC.
 
 ## Why Uncube?
 - **Accessibility**: Available on multiple platforms through a Progressive Web App.
@@ -8,7 +8,7 @@ Uncube is a speedcubing timer built with modern web technologies to provide a se
 - **Session Persistence**: Register an account to save and access your sessions across different devices.
 
 ## Features in Development
-Uncube is currently in BETA, and we are continuously adding new features and improving existing ones. Please stay tuned for updates and help us shape the future of speedcubing timers.
+[Uncube](https://uncube.codelog.co.za/timer) is currently in BETA, and we are continuously adding new features and improving existing ones. Please stay tuned for updates and help us shape the future of speedcubing timers.
 
 ## Getting Started
 1. Visit the Uncube timer [here](https://uncube.codelog.co.za/timer).
