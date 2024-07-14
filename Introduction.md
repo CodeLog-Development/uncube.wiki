@@ -8,11 +8,11 @@ Uncube is a speedcubing timer built with modern web technologies to provide a se
 - **Session Persistence**: Register an account to save and access your sessions across different devices.
 
 ## Features in Development
-Uncube is currently in BETA, and we are continuously adding new features and improving existing ones. Stay tuned for updates and contribute to help us shape the future of speedcubing timers.
+Uncube is currently in BETA, and we are continuously adding new features and improving existing ones. Please stay tuned for updates and help us shape the future of speedcubing timers.
 
 ## Getting Started
 1. Visit the Uncube timer [here](https://uncube.codelog.co.za/timer).
 2. Register an account to enable session persistence.
 3. Start using the timer to track your speedcubing sessions.
 
-Join our community, contribute to the project, and help shape the future of speedcubing timers.
+Join our community, [contribute](https://github.com/CodeLog-Development/uncube) to the project, and help shape the future of speedcubing timers.
