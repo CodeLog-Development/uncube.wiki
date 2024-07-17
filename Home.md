@@ -7,6 +7,11 @@ Uncube is a speedcubing timer for the 21st century, designed to be a modern solu
 - Progressive Web App: Usable in browsers and installable on Android, iPhone, and PC.
 - Session Persistence: Register an account to save and access your sessions across devices.
 
+## Building
+1. Clone the repository: `git clone https://github.com/CodeLog-Development/uncube`
+2. Install the dependencies: `yarn`
+3. Build the API and frontend: `yarn nx run-many -t build`
+
 ## Usage
 1. Open the web app [here](https://uncube.codelog.co.za/timer).
 2. Register an account for session persistence.
